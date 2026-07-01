@@ -1,0 +1,77 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+/jest-coverage
+*.lcov
+
+# production
+/build
+/dist
+
+# misc
+.DS_Store
+.env
+.env.*
+!.env.example
+.npmrc
+.yarnrc
+*.log
+
+# Vite
+.vite
+
+# Storybook
+.storybook-out
+storybook-static
+*.story.tsx.snap
+
+# VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# Sass/CSS
+*.css.d.ts
+
+# TypeScript
+*.tsbuildinfo
+
+# Docker
+**/.docker
+docker-compose.override.yml
+
+# Mac system files
+*.DS_Store
+
+# Prettier/ESLint
+.prettier*
+.eslintcache
+
+# Make
+*.d
+
+# Optional: ignore local development files
+*.local
+
+# Ignore output from build tools
+*.out
+
+# Ignore lock files (optional, if using only one package manager)
+# yarn.lock
+# package-lock.json
+
+# Ignore coverage from React Testing Library
+/.nyc_output
+
+# Ignore Storybook cache
+/node_modules/.cache/storybook
+
+# Ignore temporary files
+*.swp
+*.swo
+*.tmp
+*.temp
